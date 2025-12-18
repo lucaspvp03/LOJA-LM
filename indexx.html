@@ -1,0 +1,87 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Luna de Mel | Pet Shop</title>
+    <link rel="stylesheet" href="style.css">
+    <link href="https://fonts.googleapis.com/icon?family=Material+Icons" rel="stylesheet">
+</head>
+<body>
+
+    <header>
+        <h1>LUNA DE MEL</h1>
+        <p>Cuidado e carinho para o seu melhor amigo</p>
+    </header>
+
+    <div class="carrinho-flutuante" onclick="abrirCarrinho()">
+        <span class="material-icons">shopping_cart</span>
+        <span id="contador-carrinho" class="contador">0</span>
+    </div>
+
+    <div id="modal-carrinho" class="carrinho-fundo">
+        <div class="carrinho-janela">
+            <div class="carrinho-topo">
+                <h3>Seu Carrinho</h3>
+                <span class="material-icons fechar-btn" onclick="fecharCarrinho()">close</span>
+            </div>
+            <div id="itens-carrinho" class="carrinho-lista">
+                <p style="text-align:center; padding:20px;">O carrinho está vazio</p>
+            </div>
+            <div class="carrinho-rodape">
+                <button class="btn-finalizar" onclick="fecharCarrinho()">Continuar Comprando</button>
+            </div>
+        </div>
+    </div>
+
+    <section class="historia">
+        <div class="texto-historia">
+            <h2>Nossa História</h2>
+            <p>A Luna de Mel nasceu do desejo de oferecer produtos que unam conforto e durabilidade para cães. Nossa missão é fortalecer o laço entre você e seu pet.</p>
+        </div>
+    </section>
+
+    <div class="container">
+        <h2 class="titulo-sessao">Selecionados para você</h2>
+        <div class="vitrine">
+            
+            <div class="produto-card">
+                <div class="tag-frete">Frete grátis</div>
+                <img src="https://images.unsplash.com/photo-1583337130417-3346a1be7dee?q=80&w=400" alt="Caminha">
+                <div class="info-produto">
+                    <p class="nome-produto">Caminha Comfort Nuvem Luna - Azul Ciano</p>
+                    <p class="preco-antigo">R$ 180,00</p>
+                    <p class="preco-atual">R$ 129,90</p>
+                    <p class="parcelamento">12x R$ 10,82 sem juros</p>
+                    <button class="btn-comprar-ml" onclick="window.open('https://www.mercadolivre.com.br', '_blank')">Comprar agora</button>
+                </div>
+            </div>
+
+            <div class="produto-card">
+                <div class="tag-frete">Frete grátis</div>
+                <img src="https://images.unsplash.com/photo-1576201836106-db1758fd1c97?q=80&w=400" alt="Mordedor">
+                <div class="info-produto">
+                    <p class="nome-produto">Kit de Mordedores Interativos Luna 4 un.</p>
+                    <p class="preco-antigo">R$ 65,00</p>
+                    <p class="preco-atual">R$ 45,00</p>
+                    <p class="parcelamento">em 3x R$ 15,00</p>
+                    <button class="btn-comprar-ml" onclick="window.open('https://www.mercadolivre.com.br', '_blank')">Comprar agora</button>
+                </div>
+            </div>
+
+            <div class="produto-card">
+                <img src="https://images.unsplash.com/photo-1589924691995-400dc9ecc119?q=80&w=400" alt="Coleira">
+                <div class="info-produto">
+                    <p class="nome-produto">Coleira Refletiva Ajustável Premium</p>
+                    <p class="preco-atual">R$ 35,90</p>
+                    <p class="parcelamento">Envio para todo o país</p>
+                    <button class="btn-comprar-ml" onclick="window.open('https://www.mercadolivre.com.br', '_blank')">Comprar agora</button>
+                </div>
+            </div>
+
+        </div>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>>
